@@ -1,0 +1,9 @@
+streamlit
+opencv-python
+tensorflow
+Pillow
+geocoder
+folium
+openai
+requests
+streamlit-authenticator
